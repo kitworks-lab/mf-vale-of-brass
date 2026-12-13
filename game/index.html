@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vale of Brass — Tactical Mediterranean Skirmish</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="game-shell">
+    <canvas id="battle-canvas" aria-label="Vale of Brass Tactical Battlefield"></canvas>
+    <div id="hud-root">
+      <header id="top-ribbon" class="top-ribbon"></header>
+      <aside id="forecast-card" class="forecast-card is-hidden" aria-live="polite"></aside>
+      <section id="combat-log" class="combat-log" aria-label="Combat Log"></section>
+      <footer id="ability-dock" class="ability-dock"></footer>
+      <div id="modal-layer" class="modal-layer is-hidden" role="dialog" aria-modal="true"></div>
+    </div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
